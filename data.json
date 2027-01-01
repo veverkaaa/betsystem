@@ -1,7 +1,17 @@
 {
-    "date": "31. 12. 2026",
+    "date": "01. 01. 2027",
     "system_status": "AKTIVNÍ",
     "total_analyzed": "186 733 záznamů",
-    "has_data": false,
-    "best_bet": null
+    "has_data": true,
+    "best_bet": {
+        "match": "Hershey Bears vs Cleveland Monsters",
+        "league": "AHL 🏒",
+        "tip": "Hershey Bears",
+        "odds": 1.93,
+        "implied_prob": 51.8,
+        "estimated_prob": 61.9,
+        "value": 10.1,
+        "risk": "MEDIUM",
+        "stake": 8
+    }
 }
